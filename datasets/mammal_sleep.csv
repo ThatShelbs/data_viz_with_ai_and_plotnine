@@ -1,0 +1,84 @@
+name,diet,order,sleep_hours,body_kg
+Cheetah,Meat,Carnivora,12.1,50.0
+Owl monkey,Everything,Primates,17.0,0.48
+Mountain beaver,Plants,Rodentia,14.4,1.35
+Greater short-tailed shrew,Everything,Soricomorpha,14.9,0.019
+Cow,Plants,Artiodactyla,4.0,600.0
+Three-toed sloth,Plants,Pilosa,14.4,3.85
+Northern fur seal,Meat,Carnivora,8.7,20.49
+Vesper mouse,,Rodentia,7.0,0.045
+Dog,Meat,Carnivora,10.1,14.0
+Roe deer,Plants,Artiodactyla,3.0,14.8
+Goat,Plants,Artiodactyla,5.3,33.5
+Guinea pig,Plants,Rodentia,9.4,0.728
+Grivet,Everything,Primates,10.0,4.75
+Chinchilla,Plants,Rodentia,12.5,0.42
+Star-nosed mole,Everything,Soricomorpha,10.3,0.06
+African giant pouched rat,Everything,Rodentia,8.3,1.0
+Lesser short-tailed shrew,Everything,Soricomorpha,9.1,0.005
+Long-nosed armadillo,Meat,Cingulata,17.4,3.5
+Tree hyrax,Plants,Hyracoidea,5.3,2.95
+North American Opossum,Everything,Didelphimorphia,18.0,1.7
+Asian elephant,Plants,Proboscidea,3.9,2547.0
+Big brown bat,Insects,Chiroptera,19.7,0.023
+Horse,Plants,Perissodactyla,2.9,521.0
+Donkey,Plants,Perissodactyla,3.1,187.0
+European hedgehog,Everything,Erinaceomorpha,10.1,0.77
+Patas monkey,Everything,Primates,10.9,10.0
+Western american chipmunk,Plants,Rodentia,14.9,0.071
+Domestic cat,Meat,Carnivora,12.5,3.3
+Galago,Everything,Primates,9.8,0.2
+Giraffe,Plants,Artiodactyla,1.9,899.995
+Pilot whale,Meat,Cetacea,2.7,800.0
+Gray seal,Meat,Carnivora,6.2,85.0
+Gray hyrax,Plants,Hyracoidea,6.3,2.625
+Human,Everything,Primates,8.0,62.0
+Mongoose lemur,Plants,Primates,9.5,1.67
+African elephant,Plants,Proboscidea,3.3,6654.0
+Thick-tailed opposum,Meat,Didelphimorphia,19.4,0.37
+Macaque,Everything,Primates,10.1,6.8
+Mongolian gerbil,Plants,Rodentia,14.2,0.053
+Golden hamster,Plants,Rodentia,14.3,0.12
+Vole ,Plants,Rodentia,12.8,0.035
+House mouse,Plants,Rodentia,12.5,0.022
+Little brown bat,Insects,Chiroptera,19.9,0.01
+Round-tailed muskrat,Plants,Rodentia,14.6,0.266
+Slow loris,Meat,Primates,11.0,1.4
+Degu,Plants,Rodentia,7.7,0.21
+Northern grasshopper mouse,Meat,Rodentia,14.5,0.028
+Rabbit,Plants,Lagomorpha,8.4,2.5
+Sheep,Plants,Artiodactyla,3.8,55.5
+Chimpanzee,Everything,Primates,9.7,52.2
+Tiger,Meat,Carnivora,15.8,162.564
+Jaguar,Meat,Carnivora,10.4,100.0
+Lion,Meat,Carnivora,13.5,161.499
+Baboon,Everything,Primates,9.4,25.235
+Desert hedgehog,,Erinaceomorpha,10.3,0.55
+Potto,Everything,Primates,11.0,1.1
+Deer mouse,,Rodentia,11.5,0.021
+Phalanger,,Diprotodontia,13.7,1.62
+Caspian seal,Meat,Carnivora,3.5,86.0
+Common porpoise,Meat,Cetacea,5.6,53.18
+Potoroo,Plants,Diprotodontia,11.1,1.1
+Giant armadillo,Insects,Cingulata,18.1,60.0
+Rock hyrax,,Hyracoidea,5.4,3.6
+Laboratory rat,Plants,Rodentia,13.0,0.32
+African striped mouse,Everything,Rodentia,8.7,0.044
+Squirrel monkey,Everything,Primates,9.6,0.743
+Eastern american mole,Insects,Soricomorpha,8.4,0.075
+Cotton rat,Plants,Rodentia,11.3,0.148
+Mole rat,,Rodentia,10.6,0.122
+Arctic ground squirrel,Plants,Rodentia,16.6,0.92
+Thirteen-lined ground squirrel,Plants,Rodentia,13.8,0.101
+Golden-mantled ground squirrel,Plants,Rodentia,15.9,0.205
+Musk shrew,,Soricomorpha,12.8,0.048
+Pig,Everything,Artiodactyla,9.1,86.25
+Short-nosed echidna,Insects,Monotremata,8.6,4.5
+Eastern american chipmunk,Plants,Rodentia,15.8,0.112
+Brazilian tapir,Plants,Perissodactyla,4.4,207.501
+Tenrec,Everything,Afrosoricida,15.6,0.9
+Tree shrew,Everything,Scandentia,8.9,0.104
+Bottle-nosed dolphin,Meat,Cetacea,5.2,173.33
+Genet,Meat,Carnivora,6.3,2.0
+Arctic fox,Meat,Carnivora,12.5,3.38
+Red fox,Meat,Carnivora,9.8,4.23
